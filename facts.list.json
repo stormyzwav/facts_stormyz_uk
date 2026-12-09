@@ -2,7 +2,7 @@
   "facts": [
     "I use debian",
     "I'm working on an RSS Feed!",
-    "If i could use HTML for this i would. but i need to see about that.",
-    "<i>Test for HTML, i need to know if this works</i>"
+    "If i could use HTML for this i would. but it doesn't.",
+    "Aw it doesn't work."
   ]
 }
